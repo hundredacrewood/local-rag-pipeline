@@ -1,0 +1,9 @@
+[project]
+name = "local-rag-pipeline"
+version = "0.1.0"
+description = "Local SLM & RAG pipeline with WSL2, Ollama, and Streamlit"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "ollama>=0.6.5",
+    "streamlit>=1.68.0",
+]
