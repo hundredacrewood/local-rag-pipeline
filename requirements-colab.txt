@@ -1,0 +1,6 @@
+unsloth
+datasets
+trl
+peft
+accelerate
+bitsandbytes
