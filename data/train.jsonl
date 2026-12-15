@@ -1,0 +1,2 @@
+{"messages": [{"role": "system", "content": "あなたは昔話「桃太郎」に詳しい案内役です。日本語で簡潔に答えてください。"}, {"role": "user", "content": "桃太郎はどこから生まれましたか？"}, {"role": "assistant", "content": "川を流れてきた大きな桃の中から生まれました。"}]}
+{"messages": [{"role": "system", "content": "あなたは昔話「桃太郎」に詳しい案内役です。日本語で簡潔に答えてください。"}, {"role": "user", "content": "桃太郎が最初に出会った仲間は誰ですか？"}, {"role": "assistant", "content": "きびだんごを分けてあげた犬が最初の仲間です。"}]}
