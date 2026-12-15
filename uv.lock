@@ -253,12 +253,14 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "ollama" },
+    { name = "pypdf" },
     { name = "streamlit" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "ollama", specifier = ">=0.6.5" },
+    { name = "pypdf", specifier = ">=7.4.0" },
     { name = "streamlit", specifier = ">=1.68.0" },
 ]
 
@@ -682,6 +684,15 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/c1/6d/40f4817428650f8210dadbe04eccc7b5aa023ad4efb5ffb95b92db66c907/pydeck-0.9.4.tar.gz", hash = "sha256:7ad76a43b1377c0a4b75564af054d087d4dfadfafdbbb0d82da7312d04b1b271", size = 6530788, upload-time = "2026-12-11T01:50:30.281Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ec/88/67f1e13017aa277fbae4d3b1380f4c700878c8f31a7d15d63f2992f2b638/pydeck-0.9.4-py2.py3-none-any.whl", hash = "sha256:d9d5501e8aa82616751ff0649b2041dec774a2630c28d3655305f365de9e2895", size = 13072093, upload-time = "2026-12-11T01:50:28.258Z" },
+]
+
+[[package]]
+name = "pypdf"
+version = "7.4.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/89/98266e12558e369c07befa926722c66d96b5316754a96e257229ba05a860/pypdf-7.4.0.tar.gz", hash = "sha256:dc7965d25055a11ede1fc1ea5c2a737505c46eb747f702f45b2c696eeaa524ec", size = 7294846, upload-time = "2026-12-14T15:14:10.134Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/71/66/ee656e10e45e7b452921a1dacf4a76878c89885fea815f96b1b55e07ec1a/pypdf-7.4.0-py3-none-any.whl", hash = "sha256:3a424a03c8eb7fee05a7224b74db97f117b2fadb1627bfdee0cf5b27561492e9", size = 439721, upload-time = "2026-12-14T15:14:08.246Z" },
 ]
 
 [[package]]
